@@ -26,7 +26,7 @@
             exit;
         }
 
-        $id = $_GET["id"];
+        $id = (int)$_GET["id"];
 
         // REad row of the selected doctor from database table
         $sql = "SELECT * FROM doctor WHERE id=$id";
